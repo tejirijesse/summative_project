@@ -1,0 +1,8 @@
+1|What is the capital of France?|Paris
+2|What is 2 + 2?|4
+3|What programming language is this project written in?|C
+4|What is the maximum queue size in the producer-consumer simulation?|8
+5|What does TCP stand for?|Transmission Control Protocol
+6|What system call is used to create a new process?|fork
+7|What is the default port for HTTP?|80
+8|How many bits in a byte?|8

@@ -1,0 +1,22 @@
+# Compiled binaries
+binary_target
+sensor_reader
+barista_waiter
+server
+client
+*.o
+*.so
+*.dylib
+
+# Python
+__pycache__/
+*.pyc
+build/
+*.egg-info/
+
+# macOS
+.DS_Store
+*.dSYM/
+
+# Debug files
+test_output.txt
